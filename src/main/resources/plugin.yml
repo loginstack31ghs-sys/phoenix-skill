@@ -1,0 +1,9 @@
+name: ValoAgents
+version: 1.0
+main: com.valo.ValoAgents
+api-version: '1.21'
+description: Valorant ajan yetenekleri
+commands:
+  ajan:
+    description: Ajan sec
+    usage: /ajan <jett|phoenix|sage|omen|sova|reyna|brimstone|liste|birak>
